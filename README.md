@@ -1,6 +1,8 @@
-# 🎭 Solunar Themes
+# 🎭 Solunar Themes (`v2`)
 
-Official curated theme presets for **[Solunar](https://github.com/solunarofcl/Solunar)** (Vencord, Vesktop, and BetterDiscord), powered by wallpapers from **[solunarofcl/Assets](https://github.com/solunarofcl/Assets)**.
+Official curated theme presets built for **[Solunar v2](https://github.com/solunarofcl/Solunar/tree/v2)** (Vencord, Vesktop, and BetterDiscord), powered by wallpapers from **[solunarofcl/Assets](https://github.com/solunarofcl/Assets)**.
+
+> Looking for legacy Solunar `v1` presets? Switch to the [`main`](https://github.com/solunarofcl/Themes/tree/main) branch.
 
 ## Available Presets
 
